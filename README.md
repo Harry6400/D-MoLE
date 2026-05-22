@@ -1,38 +1,6 @@
-Metadata-Version: 2.4
-Name: internvl_chat
-Version: 2.0.0
-Summary: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks.
-Project-URL: Homepage, https://github.com/OpenGVLab/InternVL
-Project-URL: Bug Tracker, https://github.com/OpenGVLab/InternVL/issues
-Classifier: Programming Language :: Python :: 3
-Classifier: License :: OSI Approved :: Apache Software License
-Requires-Python: >=3.8
-Description-Content-Type: text/markdown
-Requires-Dist: torch==2.6.0
-Requires-Dist: torchvision==0.17.1
-Requires-Dist: transformers==4.44.2
-Requires-Dist: tokenizers==0.19.1
-Requires-Dist: sentencepiece==0.1.99
-Requires-Dist: shortuuid
-Requires-Dist: accelerate
-Requires-Dist: peft>=0.4.0
-Requires-Dist: bitsandbytes==0.46.0
-Requires-Dist: pydantic
-Requires-Dist: markdown2[all]
-Requires-Dist: numpy
-Requires-Dist: scikit-learn>=1.2.2
-Requires-Dist: gradio==3.35.2
-Requires-Dist: gradio_client==0.2.9
-Requires-Dist: requests
-Requires-Dist: httpx==0.24.0
-Requires-Dist: uvicorn
-Requires-Dist: fastapi
-Requires-Dist: deepspeed
-Requires-Dist: einops
-Requires-Dist: einops-exts
-Requires-Dist: timm==0.9.12
-
 # D-MoLE: Dynamic Mixture of Curriculum LoRA Experts for Continual Multimodal Instruction Tuning
+
+> Repository note: this repository is kept as a research validation copy for adapting D-MoLE and InternVL-related code to IQ-signal modulation recognition experiments. The implementation notes below are preserved from the upstream D-MoLE project context.
 
 <p align="center">
   <a href="https://arxiv.org/abs/2506.11672">
